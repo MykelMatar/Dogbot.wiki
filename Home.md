@@ -21,7 +21,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 *adds a new server to Dogbot's server list. To verify that the IP is correct and the server exists, it must be online in order to be added. A Maximum of 10 servers can be added*  
 **Params**:  
 &nbsp;&nbsp; ***IP*** - *The IP of the server you want to add*  
-&nbsp;&nbsp; ***name*** - *The name of the server you are adding. Does not have to match the actual server name, and it can be changed using /mc-change-server-name* 
+&nbsp;&nbsp; ***name*** - *The name of the server you are adding. Does not have to match the actual server name, and it can be changed using &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; /mc-change-server-name* 
 
 ### /mc-delete-server
 *removes a server from Dogbot's server list*  
