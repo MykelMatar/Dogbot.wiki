@@ -2,17 +2,13 @@
 
 # Welcome to the Dogbot wiki! 
 
-Here, you will find all the information about every command Dogbot has to offer. Dogbot does not have a ton of features, but the few features it does have are comprehensive, so reading about each command that interests you would help you get the most out of it. Click on any link below to go to page of the commands you are most interested in. 
-
-* Minecraft Server Tracking Commands
-* Enlist Users Commands
-* Game Stats Commands
-* Interactive Game Commands
-* Misc. Commands
-
-
+Here, you will find all the information about every command Dogbot has to offer. Dogbot does not have a ton of features, but the few features it does have are comprehensive, so reading about each command that interests you would help you get the most out of it. Click on any link below to go to page of the commands you are most interested in.   
+  
+  
+  
+  
 # Command Information
-
+## Minecraft Server Tracking Commands
 ### /mc-server-status  
 *retrieves server status of the server selected by the /mc-change-server command. If there is only 1 server registered in Dogbot, it will automatically use that server*   
 **Params**: none 
