@@ -1,0 +1,1 @@
+![Dogbot](https://github.com/MykelMatar/Dogbot/blob/Discord.js14/src/dependencies/images/Dogbot_Logo_512.png)
