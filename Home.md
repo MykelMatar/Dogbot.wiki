@@ -135,7 +135,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **message**    |       no        |         message you want Dogbot to say        |
 
 
-### ```/elp```
-***lists all commands and relevant information (like this wiki but worse)***   
+### ```/help```
+***links to this wiki***   
 
 
