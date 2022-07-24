@@ -2,7 +2,9 @@
 
 # Welcome to the Dogbot wiki! 
 
-Here, you will find all the information about every command Dogbot has to offer. Dogbot does not have a ton of features, but the few features it does have are comprehensive, so reading about each command that interests you will help you get the most out of it. Navigate to the commands that interest you the most by clicking on the names on the right hand side. 
+Here, you will find all the information about every command Dogbot has to offer. Dogbot does not have a ton of features, but the few features it does have are comprehensive, so reading about each command that interests you will help you get the most out of it. Navigate to the commands that interest you the most by clicking on the names on the right hand side.  
+
+### 📷 **[IMAGE GALLERY](https://github.com/MykelMatar/Dogbot#image-gallery )** 
   
   
   
