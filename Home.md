@@ -93,7 +93,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 ***Clears the role used to automate /enlist-users***   
   
   
-## 📈 Stats Commands 📈
+## 📈 Game Stats Commands 📈
 
 ### ```/get-stats-valorant```
 ***Retrieves valorant stats from tracker.gg***   
@@ -102,9 +102,6 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **username**   |       no        |       player's username, case sensitive       |
 |     **tag**     |       no        |       player's tag (characters after the #)   |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
-
-### ```/server-stats```
-***displays some stats about the server you are in***   
   
   
 ## 🎲 Game Commands 🎲
@@ -128,6 +125,9 @@ Here, you will find all the information about every command Dogbot has to offer.
   
 ## 🐕 Other Commands 🐕 
 
+### ```/server-stats```
+***displays some stats about the server you are in***     
+  
 ### ```/speak```
 ***send a message through Dogbot (Dogbot is not held accountable for hurt feelings, he is just listening like a good boy)***   
 |      Params     |    optional?    |                  description                  |
