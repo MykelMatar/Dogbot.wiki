@@ -10,7 +10,7 @@ Here, you will find all the information about every command Dogbot has to offer.
   
   
 # Command Information
-D *indicates that the command requires Administrator permission to use*
+🔺  *indicates that the command requires Administrator permission to use*
 
 ## 🟩 Minecraft Server Tracking Commands 🟩 
 **⚠ NO COMMANDS CURRENTLY SUPPORT BEDROCK EDITION SERVERS EXCEPT FOR ```/mc-single-server-status``` ⚠** 
@@ -32,7 +32,7 @@ D *indicates that the command requires Administrator permission to use*
 ### ```/mc-change-server```
 **changes the server being tracked by /mc-server-status. Cannot be used if there is only 1 registered server**  
 
-### ```/mc-add-server``` 🔴 
+### ```/mc-add-server```🔸 
 **adds a new server to Dogbot's server list. To verify that the IP is correct and the server exists, it must be online in order to be added. A Maximum of 10 servers can be added**  
 |    Params   |    optional?    |             description             |
 |:-----------:|:---------------:|-------------------------------------|
@@ -40,7 +40,7 @@ D *indicates that the command requires Administrator permission to use*
 |  **port**   |       yes       | the port of the server. Default is 25565|
 |  **name**   |       no        | The name of the server you are adding. Does not have to match the actual server name, and it can be changed using [/mc-change-server-name](#mc-change-server-name)|
 
-### ```/mc-delete-server``` 🔴
+### ```/mc-delete-server```🔸
 **removes a server from Dogbot's server list**  
 
 ### ```/mc-list-servers```
@@ -49,13 +49,13 @@ D *indicates that the command requires Administrator permission to use*
 |:-----------:|:---------------:|-------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|  
 
-### ```/mc-change-server-name``` 🔴
+### ```/mc-change-server-name```🔸
 **changes the name of an existing server in Dogbot's server list**    
 |    Params   |    optional?    |             description             |
 |:-----------:|:---------------:|-------------------------------------|
 |**newname**  |       no        | the new name you want to give the server|
 
-### ```/mc-change-server-ip``` 🔴
+### ```/mc-change-server-ip```🔸
 **changes the ip of an existing server in Dogbot's server list. Once again, the new server must be online otherwise it will deny the change**  
 |    Params   |    optional?    |                 description                |
 |:-----------:|:---------------:|--------------------------------------------|
@@ -80,7 +80,7 @@ D *indicates that the command requires Administrator permission to use*
 |:-----------:|:---------------:|-------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|       
   
-### ```/setrole-autoenlist``` 🔴
+### ```/setrole-autoenlist```🔸
 ***Changes the role used to for automated enlisting***   
 |      Params     |    optional?    |                       description                     |
 |:---------------:|:---------------:|-------------------------------------------------------|
@@ -89,7 +89,7 @@ D *indicates that the command requires Administrator permission to use*
 ### ```/checkrole-autoenlist```
 ***Returns the role currently being used to auto enlist***  
   
-### ```/clearrole-autoenlist``` 🔴
+### ```/clearrole-autoenlist```🔸
 ***Clears the role used to automate /enlist-users***   
   
   
@@ -128,7 +128,7 @@ D *indicates that the command requires Administrator permission to use*
 ### ```/server-stats```
 ***displays some stats about the server you are in***     
   
-### ```/speak``` 🔴
+### ```/speak```🔸 
 ***send a message through Dogbot (Dogbot is not held accountable for hurt feelings, he is just listening like a good boy)***   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
