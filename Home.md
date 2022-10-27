@@ -10,7 +10,7 @@ Here, you will find all the information about every command Dogbot has to offer.
   
   
 # Command Information
-🔺  *indicates that the command requires Administrator permission to use*
+🔸  *indicates that the command requires Administrator permission to use*
 
 ## 🟩 Minecraft Server Tracking Commands 🟩 
 **⚠ NO COMMANDS CURRENTLY SUPPORT BEDROCK EDITION SERVERS EXCEPT FOR ```/mc-single-server-status``` ⚠** 
