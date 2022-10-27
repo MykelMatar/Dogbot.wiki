@@ -80,17 +80,17 @@ Here, you will find all the information about every command Dogbot has to offer.
 |:-----------:|:---------------:|-------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|       
   
-### ```/setrole-autoenlist```🔸
+### ```/enlist-set-role```🔸
 ***Changes the role used to for automated enlisting***   
 |      Params     |    optional?    |                       description                     |
 |:---------------:|:---------------:|-------------------------------------------------------|
-|    **role**     |       no        |       the role Dogbot checks for autoenlisting        |
+|    **role**     |       no        |       the role Dogbot mentions in /enlist-users        |
 
-### ```/checkrole-autoenlist```
-***Returns the role currently being used to auto enlist***  
+### ```/enlist-check role```
+***Returns the role currently being mentioned in /enlist-users***  
   
-### ```/clearrole-autoenlist```🔸
-***Clears the role used to automate /enlist-users***   
+### ```/enlist-clear-role```🔸
+***Clears the role being mentioned in /enlist-users***   
   
   
 ## 📈 Game Stats Commands 📈
@@ -112,9 +112,6 @@ Here, you will find all the information about every command Dogbot has to offer.
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **opponent**   |       no        |       user you want to play against           |
 
-
-### ```/typing-race```
-***Start a typing race against other users***   
 
 ### ```/magic8```
 ***Dogbot Makes a prediction via a magic 8 ball (also happens to be the ball he plays fetch with)***   
