@@ -73,6 +73,10 @@ Here, you will find all the information about every command Dogbot has to offer.
 
 ### ```/enlist-stats```
 **Shows how many times a user enlisted and rejected the enlist prompt + some other stats**  
+|  Params  | optional? | description                                         |
+|:--------:|:---------:| --------------------------------------------------- |
+| **user** |    yes    | user you want to get stats for. Default is yourself |
+|  **hide**   |       yes       | Whether to display the response or not |                                                           |
   
 ### ```/enlist-leaderboard```
 **Displays top 3 and bottom 3 gamers**  
@@ -96,14 +100,38 @@ Here, you will find all the information about every command Dogbot has to offer.
 ## 📈 Game Stats Commands 📈
 
 ### ```/get-stats-valorant```
-***Retrieves valorant stats from tracker.gg***   
+***Retrieves valorant stats from tracker.gg. Use /set-profile-valorant to use command without parameters***. 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |       no        |       player's username, case sensitive       |
 |     **tag**     |       no        |       player's tag (characters after the #)   |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
+### ```/get-stats-warzone```
+***Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|  **username**   |      yes        |       player's username, case sensitive       |
+|  **platform**   |      yes        |       platform: Activision, Xbox, or PSN      |
+|    **hide**     |      yes        |      Whether to display the response or not   | 
+
+### ```/set-profile-valorant```
+***Sets your Valorant profile. Removes need to use parameters when retrieving stats.*** 
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|  **username**   |       no        |       player's username, case sensitive       |
+|     **tag**     |       no        |       player's tag (characters after the #)   |
+|    **hide**     |      yes        |      Whether to display the response or not   | 
   
+### ```/set-profile-warzone```
+***Sets your warzone profile. Removes need to use parameters when retrieving stats.*** 
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|  **username**   |      yes        |       player's username, case sensitive       |
+|  **platform**   |      yes        |       platform: Activision, Xbox, or PSN      |
+|    **hide**     |      yes        |      Whether to display the response or not   | 
+
+
 ## 🎲 Game Commands 🎲
 
 ### ```/tictactoe```
