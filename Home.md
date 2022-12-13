@@ -73,22 +73,22 @@ Here, you will find all the information about every command Dogbot has to offer.
 
 ### ```/enlist-stats```
 **Shows how many times a user enlisted and rejected the enlist prompt + some other stats**  
-|  Params  | optional? | description                                         |
-|:--------:|:---------:| --------------------------------------------------- |
-| **user** |    yes    | user you want to get stats for. Default is yourself |
-|  **hide**   |       yes       | Whether to display the response or not |                                                           |
+|   Params  | optional? |                   description                       |
+|:---------:|:---------:| --------------------------------------------------- |
+| **user**  |    yes    | user you want to get stats for. Default is yourself |
+| **hide**  |    yes    | Whether to display the response or not              |
   
 ### ```/enlist-leaderboard```
 **Displays top 3 and bottom 3 gamers**  
-|    Params   |    optional?    |             description             |
-|:-----------:|:---------------:|-------------------------------------|
+|    Params   |    optional?    |              description              |
+|:-----------:|:---------------:|---------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|       
   
 ### ```/enlist-set-role```🔸
 ***Changes the role used to for automated enlisting***   
 |      Params     |    optional?    |                       description                     |
 |:---------------:|:---------------:|-------------------------------------------------------|
-|    **role**     |       no        |       the role Dogbot mentions in /enlist-users        |
+|    **role**     |       no        |       the role Dogbot mentions in /enlist-users       |
 
 ### ```/enlist-check role```
 ***Returns the role currently being mentioned in /enlist-users***  
@@ -108,14 +108,14 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
 ### ```/get-stats-warzone```
-***Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters
+***Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters.***
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |      yes        |       player's username, case sensitive       |
 |  **platform**   |      yes        |       platform: Activision, Xbox, or PSN      |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
 
-### ```/set-profile-valorant```
+### ```/set-profile-valorant```  
 ***Sets your Valorant profile. Removes need to use parameters when retrieving stats.*** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
@@ -123,7 +123,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |     **tag**     |       no        |       player's tag (characters after the #)   |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
-### ```/set-profile-warzone```
+### ```/set-profile-warzone```  
 ***Sets your warzone profile. Removes need to use parameters when retrieving stats.*** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
