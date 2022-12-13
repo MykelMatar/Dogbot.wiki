@@ -85,22 +85,22 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **hide**   |       yes       | Whether to display the response or not|       
   
 ### ```/enlist-set-role```🔸
-***Changes the role used to for automated enlisting***   
+**Changes the role used to for automated enlisting**   
 |      Params     |    optional?    |                       description                     |
 |:---------------:|:---------------:|-------------------------------------------------------|
 |    **role**     |       no        |       the role Dogbot mentions in /enlist-users       |
 
 ### ```/enlist-check role```
-***Returns the role currently being mentioned in /enlist-users***  
+**Returns the role currently being mentioned in /enlist-users**  
   
 ### ```/enlist-clear-role```🔸
-***Clears the role being mentioned in /enlist-users***   
+**Clears the role being mentioned in /enlist-users**   
   
   
 ## 📈 Game Stats Commands 📈
 
 ### ```/get-stats-valorant```
-***Retrieves valorant stats from tracker.gg. Use /set-profile-valorant to use command without parameters***. 
+**Retrieves valorant stats from tracker.gg. Use /set-profile-valorant to use command without parameters.** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |       no        |       player's username, case sensitive       |
@@ -108,7 +108,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
 ### ```/get-stats-warzone```
-***Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters.***
+**Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters.**
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |      yes        |       player's username, case sensitive       |
@@ -116,7 +116,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **hide**     |      yes        |      Whether to display the response or not   | 
 
 ### ```/set-profile-valorant```  
-***Sets your Valorant profile. Removes need to use parameters when retrieving stats.*** 
+**Sets your Valorant profile. Removes need to use parameters when retrieving stats.** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |       no        |       player's username, case sensitive       |
@@ -124,7 +124,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
 ### ```/set-profile-warzone```  
-***Sets your warzone profile. Removes need to use parameters when retrieving stats.*** 
+**Sets your warzone profile. Removes need to use parameters when retrieving stats.** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |      yes        |       player's username, case sensitive       |
@@ -135,14 +135,14 @@ Here, you will find all the information about every command Dogbot has to offer.
 ## 🎲 Game Commands 🎲
 
 ### ```/tictactoe```
-***Play tic tac toe against another user***   
+**Play tic tac toe against another user**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **opponent**   |       no        |       user you want to play against           |
 
 
 ### ```/magic8```
-***Dogbot Makes a prediction via a magic 8 ball (also happens to be the ball he plays fetch with)***   
+**Dogbot Makes a prediction via a magic 8 ball (also happens to be the ball he plays fetch with)**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **prompt**     |       no        |     the prompt you desire a prediction for    |
@@ -151,16 +151,16 @@ Here, you will find all the information about every command Dogbot has to offer.
 ## 🐕 Other Commands 🐕 
 
 ### ```/server-stats```
-***displays some stats about the server you are in***     
+**displays some stats about the server you are in**     
   
 ### ```/speak```🔸 
-***send a message through Dogbot (Dogbot is not held accountable for hurt feelings, he is just listening like a good boy)***   
+**send a message through Dogbot (Dogbot is not held accountable for hurt feelings, he is just listening like a good boy)**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **message**    |       no        |         message you want Dogbot to say        |
 
 
 ### ```/help```
-***links to this wiki***   
+**links to this wiki**   
 
 
