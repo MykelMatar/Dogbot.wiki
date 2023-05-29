@@ -15,22 +15,17 @@ Here, you will find all the information about every command Dogbot has to offer.
 ## 🟩 Minecraft Server Tracking Commands 🟩 
 **⚠ NO COMMANDS CURRENTLY SUPPORT BEDROCK EDITION SERVERS EXCEPT FOR ```/mc-single-server-status``` ⚠** 
   
-### ```/mc-server-status```  
-**retrieves server status of the server selected by the /mc-change-server command. If there is only 1 server registered in Dogbot, it will automatically use that server**       
+### ```/mc-status```  
+**retrieves server status of the server selected by the /mc-select-server command, or checks the server you input via the parameters. If there is only 1 server registered in Dogbot, it will automatically use that server**       
 |    Params   |    optional?    |             description             |
 |:-----------:|:---------------:|-------------------------------------|
-|  **hide**   |       yes       | Whether to display the response or not|   
-  
-### ```/mc-single-server-status```  
-**retrieves status of any server, Java or Bedrock. Requires user input for IP and port.**   
-|    Params   |    optional?    |             description             |
-|:-----------:|:---------------:|-------------------------------------|
-|  **IP**     |       no        | the IP of the server to check       |
+|  **IP**     |       yes        | the IP of the server to check       |
 |  **port**   |       yes       | the port of the server. Default is 25565|
-|  **hide**   |       yes       | Whether to display the response or not|
+|  **search user**   |       yes       | check if a user is online. probably won't work on large servers|
+|  **hide**   |       yes       | Whether to display the response or not|   
 
-### ```/mc-change-server```
-**changes the server being tracked by /mc-server-status. Cannot be used if there is only 1 registered server**  
+### ```/mc-select-server```
+**changes the server being tracked by /mc-status. Cannot be used if there is only 1 registered server**  
 
 ### ```/mc-add-server```🔸 
 **adds a new server to Dogbot's server list. To verify that the IP is correct and the server exists, it must be online in order to be added. A Maximum of 10 servers can be added**  
@@ -38,24 +33,24 @@ Here, you will find all the information about every command Dogbot has to offer.
 |:-----------:|:---------------:|-------------------------------------|
 |  **IP**     |       no        | The IP of the server you want to add|
 |  **port**   |       yes       | the port of the server. Default is 25565|
-|  **name**   |       no        | The name of the server you are adding. Does not have to match the actual server name, and it can be changed using [/mc-change-server-name](#mc-change-server-name)|
+|  **name**   |       no        | The name of the server you are adding. Does not have to match the actual server name, and it can be changed using [/mc-change-name](#mc-change-name)|
 
 ### ```/mc-delete-server```🔸
 **removes a server from Dogbot's server list**  
 
 ### ```/mc-list-servers```
-**lists all servers in Dogbot's server list. You can use the buttons on the response to add, remove, or change the server.**  
+**lists all servers in Dogbot's server list. You can use the buttons on the response to remove, change, or get the status of the servers.**  
 |    Params   |    optional?    |             description             |
 |:-----------:|:---------------:|-------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|  
 
-### ```/mc-change-server-name```🔸
+### ```/mc-change-name```🔸
 **changes the name of an existing server in Dogbot's server list**    
 |    Params   |    optional?    |             description             |
 |:-----------:|:---------------:|-------------------------------------|
 |**newname**  |       no        | the new name you want to give the server|
 
-### ```/mc-change-server-ip```🔸
+### ```/mc-change-ip```🔸
 **changes the ip of an existing server in Dogbot's server list. Once again, the new server must be online otherwise it will deny the change**  
 |    Params   |    optional?    |                 description                |
 |:-----------:|:---------------:|--------------------------------------------|
@@ -63,38 +58,33 @@ Here, you will find all the information about every command Dogbot has to offer.
 
 
 
-## 🎮 User Enlist Commands 🎮
+## 🎮 Fetch Commands 🎮
 
-### ```/enlist-users```
-**creates an interaction prompt to enlist other users for an event or group**   
+### ```/fetch-gamers```
+**creates an interaction to see if your friends want to game**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |**description**  |       yes       | description of the event you are enlisting for|
 
-### ```/enlist-stats```
-**Shows how many times a user enlisted and rejected the enlist prompt + some other stats**  
+### ```/fetch-stats```
+**Shows how many times a user has said yes, no, or maybe + some other stats**  
 |   Params  | optional? |                   description                       |
 |:---------:|:---------:| --------------------------------------------------- |
 | **user**  |    yes    | user you want to get stats for. Default is yourself |
 | **hide**  |    yes    | Whether to display the response or not              |
   
-### ```/enlist-leaderboard```
+### ```/fetch-leaderboard```
 **Displays top 3 and bottom 3 gamers**  
 |    Params   |    optional?    |              description              |
 |:-----------:|:---------------:|---------------------------------------|
 |  **hide**   |       yes       | Whether to display the response or not|       
   
-### ```/enlist-set-role```🔸
-**Changes the role used to for automated enlisting**   
+### ```/fetch-role```🔸
+**Shows, changes, or clears the role that is mentioned when Dogbot fetches gamers. If no parameter is provided, it will tell you which role is currently being used. If the role parameter is used, it will set the role. If the clear-role parameter is set to True, it will clear the role.**   
 |      Params     |    optional?    |                       description                     |
 |:---------------:|:---------------:|-------------------------------------------------------|
-|    **role**     |       no        |       the role Dogbot mentions in /enlist-users       |
-
-### ```/enlist-check role```
-**Returns the role currently being mentioned in /enlist-users**  
-  
-### ```/enlist-clear-role```🔸
-**Clears the role being mentioned in /enlist-users**   
+|    **role**     |       yes        |       the role Dogbot mentions in /fetch-gamers      |
+|    **clear-role**     |       yes        |       set to true to clear the role used       |
   
   
 ## 📈 Game Stats Commands 📈
@@ -108,7 +98,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **hide**     |      yes        |      Whether to display the response or not   | 
   
 ### ```/get-stats-warzone```
-**Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters.**
+**Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters. Does not work right now, api endpoints are not available**
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |  **username**   |      yes        |       player's username, case sensitive       |
@@ -153,11 +143,17 @@ Here, you will find all the information about every command Dogbot has to offer.
 ### ```/server-stats```
 **displays some stats about the server you are in**     
   
-### ```/speak```🔸 
-**send a message through Dogbot (Dogbot is not held accountable for hurt feelings, he is just listening like a good boy)**   
+### ```/poll```🔸 
+**Create an anonymous poll for a set amount of time.**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
-|  **message**    |       no        |         message you want Dogbot to say        |
+|  **prompt**    |       no        |         what you are polling        |
+|  **time**    |       no        |         how long you want the poll to be up        |
+|  **choice1**    |       no        |         1st option        |
+|  **choice2**    |       no        |         2nd option        |
+|  **choice3**    |       yes        |         3rd option        |
+|  **choice4**    |       yes        |         4th option        |
+|  **choice5**    |       yes        |         5th option        |
 
 
 ### ```/help```
