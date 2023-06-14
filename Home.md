@@ -86,7 +86,28 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    **role**     |       yes        |       the role Dogbot mentions in /fetch-gamers      |
 |    **clear-role**     |       yes        |       set to true to clear the role used       |
   
+
+## 🔮 Prediction Commands🔮
+
+### ```/prediction```
+**creates an interaction to see if your friends want to game**   
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|**prediction**  |       no       | what you want to predict |
+
+### ```/prediction-stats```
+**Shows total points and correct and incorrect number of guesses.**  
+|   Params  | optional? |                   description                       |
+|:---------:|:---------:| --------------------------------------------------- |
+| **user**  |    yes    | user you want to get stats for. Default is yourself |
+| **hide**  |    yes    | Whether to display the response or not              |
   
+### ```/prediction-leaderboard```
+**Displays top 10 users with the most points**  
+|    Params   |    optional?    |              description              |
+|:-----------:|:---------------:|---------------------------------------|
+|  **hide**   |       yes       | Whether to display the response or not|   
+
 ## 📈 Game Stats Commands 📈
 
 ### ```/get-stats-valorant```
