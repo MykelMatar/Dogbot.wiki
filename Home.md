@@ -14,7 +14,6 @@ Here, you will find all the information about every command Dogbot has to offer.
 🔸  *indicates that the command requires Administrator permission to use*
 
 ## 🟩 Minecraft Server Tracking Commands 🟩 
-**⚠ NO COMMANDS CURRENTLY SUPPORT BEDROCK EDITION SERVERS EXCEPT FOR ```/mc-single-server-status``` ⚠** 
   
 ### ```/mc-status```  
 **retrieves server status of the server selected by the /mc-select-server command, or checks the server you input via the parameters. If there is only 1 server registered in Dogbot, it will automatically use that server**       
