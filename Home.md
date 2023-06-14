@@ -1,6 +1,7 @@
 <img align="right" src="https://github.com/MykelMatar/Dogbot/blob/Discord.js14/src/dependencies/images/Dogbot.png">
 
 # Welcome to the Dogbot wiki! 
+[Click to add Dogbot to your server](https://discord.com/api/oauth2/authorize?client_id=848283770041532425&permissions=8&scope=bot%20applications.commands)
 
 Here, you will find all the information about every command Dogbot has to offer. Dogbot does not have a ton of features, but the few features it does have are comprehensive, so reading about each command that interests you will help you get the most out of it. Navigate to the commands that interest you the most by clicking on the names on the right hand side.  
 
