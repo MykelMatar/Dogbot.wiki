@@ -117,14 +117,6 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **username**   |       no        |       player's username, case sensitive       |
 |     **tag**     |       no        |       player's tag (characters after the #)   |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
-  
-### ```/get-stats-warzone```
-**Retrieves Warzone stats. Use /set-profile-warzone to use command without parameters. Does not work right now, api endpoints are not available**
-|      Params     |    optional?    |                  description                  |
-|:---------------:|:---------------:|-----------------------------------------------|
-|  **username**   |      yes        |       player's username, case sensitive       |
-|  **platform**   |      yes        |       platform: Activision, Xbox, or PSN      |
-|    **hide**     |      yes        |      Whether to display the response or not   | 
 
 ### ```/set-profile-valorant```  
 **Sets your Valorant profile. Removes need to use parameters when retrieving stats.** 
@@ -133,14 +125,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **username**   |       no        |       player's username, case sensitive       |
 |     **tag**     |       no        |       player's tag (characters after the #)   |
 |    **hide**     |      yes        |      Whether to display the response or not   | 
-  
-### ```/set-profile-warzone```  
-**Sets your warzone profile. Removes need to use parameters when retrieving stats.** 
-|      Params     |    optional?    |                  description                  |
-|:---------------:|:---------------:|-----------------------------------------------|
-|  **username**   |      yes        |       player's username, case sensitive       |
-|  **platform**   |      yes        |       platform: Activision, Xbox, or PSN      |
-|    **hide**     |      yes        |      Whether to display the response or not   | 
+ 
 
 
 ## 🎲 Game Commands 🎲
