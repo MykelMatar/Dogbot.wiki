@@ -110,7 +110,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 
 ## 📈 Game Stats Commands 📈
 
-### ```/get-stats-valorant```
+### ```/get-stats-valorant``` - not working right now
 **Retrieves valorant stats from tracker.gg. Use /set-profile-valorant to use command without parameters.** 
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
