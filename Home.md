@@ -13,6 +13,35 @@ Here, you will find all the information about every command Dogbot has to offer.
 # Command Information
 🔸  *indicates that the command requires Administrator permission to use*
 
+## 🎮 Fetch Commands 🎮
+
+### ```/fetch-gamers```
+**creates an interaction to see if your friends want to game**   
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|**description**  |       yes       | description of the event you are enlisting for|
+
+### ```/fetch-stats```
+**Shows how many times a user has said yes, no, or maybe + some other stats**  
+|   Params  | optional? |                   description                       |
+|:---------:|:---------:| --------------------------------------------------- |
+| **user**  |    yes    | user you want to get stats for. Default is yourself |
+| **hide**  |    yes    | Whether to display the response or not              |
+  
+### ```/fetch-leaderboard```
+**Displays top 3 and bottom 3 gamers**  
+|    Params   |    optional?    |              description              |
+|:-----------:|:---------------:|---------------------------------------|
+|  **hide**   |       yes       | Whether to display the response or not|       
+  
+### ```/fetch-role```🔸
+**Shows, changes, or clears the role that is mentioned when Dogbot fetches gamers. If no parameter is provided, it will tell you which role is currently being used. If the role parameter is used, it will set the role. If the clear-role parameter is set to True, it will clear the role.**   
+|      Params     |    optional?    |                       description                     |
+|:---------------:|:---------------:|-------------------------------------------------------|
+|    **role**     |       yes        |       the role Dogbot mentions in /fetch-gamers      |
+|    **clear-role**     |       yes        |       set to true to clear the role used       |
+
+
 ## 🟩 Minecraft Server Tracking Commands 🟩 
   
 ### ```/mc-status```  
@@ -55,36 +84,6 @@ Here, you will find all the information about every command Dogbot has to offer.
 |    Params   |    optional?    |                 description                |
 |:-----------:|:---------------:|--------------------------------------------|
 |**new-ip**   |       no        | the new ip you want to change the server to|
-
-
-
-## 🎮 Fetch Commands 🎮
-
-### ```/fetch-gamers```
-**creates an interaction to see if your friends want to game**   
-|      Params     |    optional?    |                  description                  |
-|:---------------:|:---------------:|-----------------------------------------------|
-|**description**  |       yes       | description of the event you are enlisting for|
-
-### ```/fetch-stats```
-**Shows how many times a user has said yes, no, or maybe + some other stats**  
-|   Params  | optional? |                   description                       |
-|:---------:|:---------:| --------------------------------------------------- |
-| **user**  |    yes    | user you want to get stats for. Default is yourself |
-| **hide**  |    yes    | Whether to display the response or not              |
-  
-### ```/fetch-leaderboard```
-**Displays top 3 and bottom 3 gamers**  
-|    Params   |    optional?    |              description              |
-|:-----------:|:---------------:|---------------------------------------|
-|  **hide**   |       yes       | Whether to display the response or not|       
-  
-### ```/fetch-role```🔸
-**Shows, changes, or clears the role that is mentioned when Dogbot fetches gamers. If no parameter is provided, it will tell you which role is currently being used. If the role parameter is used, it will set the role. If the clear-role parameter is set to True, it will clear the role.**   
-|      Params     |    optional?    |                       description                     |
-|:---------------:|:---------------:|-------------------------------------------------------|
-|    **role**     |       yes        |       the role Dogbot mentions in /fetch-gamers      |
-|    **clear-role**     |       yes        |       set to true to clear the role used       |
   
 
 ## 🔮 Prediction Commands🔮
