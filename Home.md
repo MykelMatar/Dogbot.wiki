@@ -127,10 +127,16 @@ Here, you will find all the information about every command Dogbot has to offer.
  
 
 
-## 🎲 Game Commands 🎲
+## 🎲 Settings Commands 🎲
 
+### ```/auto-detect-mc-ip```
+**automatically scans your chat for IPs and Dogbot will ask if you want to add it if he sees one. Default is on.**
 
+### ```/set-timezone```
+**sets the timezone used when calculating the fetch-gamers timer. No default, must be set.**
 
+### ```/get-timezone```
+**displays timezone used when calculating the fetch-gamers timer.**
   
   
 ## 🐕 Other Commands 🐕 
