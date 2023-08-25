@@ -129,18 +129,8 @@ Here, you will find all the information about every command Dogbot has to offer.
 
 ## 🎲 Game Commands 🎲
 
-### ```/tictactoe```
-**Play tic tac toe against another user**   
-|      Params     |    optional?    |                  description                  |
-|:---------------:|:---------------:|-----------------------------------------------|
-|  **opponent**   |       no        |       user you want to play against           |
 
 
-### ```/magic8```
-**Dogbot Makes a prediction via a magic 8 ball (also happens to be the ball he plays fetch with)**   
-|      Params     |    optional?    |                  description                  |
-|:---------------:|:---------------:|-----------------------------------------------|
-|  **prompt**     |       no        |     the prompt you desire a prediction for    |
   
   
 ## 🐕 Other Commands 🐕 
@@ -160,8 +150,16 @@ Here, you will find all the information about every command Dogbot has to offer.
 |  **choice4**    |       yes        |         4th option        |
 |  **choice5**    |       yes        |         5th option        |
 
+### ```/magic8```
+**Dogbot Makes a prediction via a magic 8 ball (also happens to be the ball he plays fetch with)**   
+|      Params     |    optional?    |                  description                  |
+|:---------------:|:---------------:|-----------------------------------------------|
+|  **prompt**     |       no        |     the prompt you desire a prediction for    |
+
+### ```/patch-notes```
+**shows Dogbot's most recent changes*  
 
 ### ```/help```
-**links to this wiki**   
+**links to this wiki and has detailed pages for every command**   
 
 
