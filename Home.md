@@ -89,7 +89,7 @@ Here, you will find all the information about every command Dogbot has to offer.
 ## 🔮 Prediction Commands🔮
 
 ### ```/prediction```
-**creates an interaction to see if your friends want to game**   
+**creates an prediction to bet on**   
 |      Params     |    optional?    |                  description                  |
 |:---------------:|:---------------:|-----------------------------------------------|
 |**prediction**  |       no       | what you want to predict |
